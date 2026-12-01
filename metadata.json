@@ -1,0 +1,6 @@
+{
+  "name": "FoodieBot AI",
+  "description": "Your Smart Food Companion — AI-powered food customer support assistant for menu discovery, dish recommendations, ingredient insights, order tracking, and complaint resolution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
